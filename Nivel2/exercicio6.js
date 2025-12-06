@@ -11,6 +11,6 @@ let profundidade = prompt('Digite a altura da caixa: ')
 let volume = comprimento * largura * profundidade
 
 console.log(`O volume de uma caixa com Comprimento: ${comprimento} 
-                \n largura: ${largura}
-                \n profundidade ${profundidade}
-                \n é igual a ${volume} cm³`)
+                 largura: ${largura}
+                 profundidade ${profundidade}
+                 é igual a ${volume} cm³`)

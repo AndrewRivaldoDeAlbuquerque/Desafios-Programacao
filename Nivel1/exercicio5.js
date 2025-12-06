@@ -1,6 +1,5 @@
 // Imprimir o perímetro de um hexágono (soma dos 6 lados)
 
-
 const prompt = require('prompt-sync')();
 
 let lado1 = parseFloat(prompt('Digite o lado 1: '))

@@ -7,4 +7,4 @@ let altura = parseFloat(prompt('Digite sua altura: '))
 
 let imc = peso / (altura * altura)
 
-console.log('Seu IMC é ' + imc)
+console.log(`Seu IMC é ${imc.toFixed(2)}`)
